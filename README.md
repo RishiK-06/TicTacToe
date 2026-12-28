@@ -47,7 +47,7 @@ You'll see a board numbered 1–9:
 7 | 8 | 9
 ```
 
-- Type a number (1–9) and press **Enter** to place your **X**
+- Type a number (1–9) and press **Enter** to place **X**
 - Invalid input or taken squares are ignored — just try again
 - After your move, the computer instantly replies with **O**
 - Game ends when someone gets three in a row, or the board fills (draw)
